@@ -3,7 +3,7 @@ title: "なぜ今、CPSA-Fでソフトウェアアーキテクチャを学ぶの
 emoji: "📐"
 type: "tech"
 topics: ["architecture", "cpsa", "isaqb"]
-published: false
+published: true
 ---
 
 ## はじめに
