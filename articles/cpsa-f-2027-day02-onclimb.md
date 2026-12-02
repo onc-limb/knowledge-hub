@@ -3,7 +3,7 @@ title: "ソフトウェアアーキテクチャとは何か"
 emoji: "📐"
 type: "tech"
 topics: ["architecture", "cpsa", "isaqb"]
-published: false
+published: true
 ---
 
 ## はじめに
