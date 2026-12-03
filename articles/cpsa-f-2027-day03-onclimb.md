@@ -3,7 +3,7 @@ title: "ソフトウェアアーキテクトの役割と責務"
 emoji: "📐"
 type: "tech"
 topics: ["architecture", "cpsa", "isaqb"]
-published: false
+published: true
 ---
 
 ## はじめに
