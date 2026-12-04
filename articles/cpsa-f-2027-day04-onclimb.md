@@ -3,7 +3,7 @@ title: "アーキテクチャを決める要求と制約"
 emoji: "📐"
 type: "tech"
 topics: ["architecture", "cpsa", "isaqb"]
-published: false
+published: true
 ---
 
 ## はじめに
