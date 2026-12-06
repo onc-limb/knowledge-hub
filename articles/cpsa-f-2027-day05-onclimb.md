@@ -47,22 +47,22 @@ ISO/IEC 25010は、ソフトウェア製品を含むICT製品の品質モデル�
 | 機能適合性（Functional suitability） | 機能完全性、機能正確性、機能適切性 |
 | 性能効率性（Performance efficiency） | 時間効率性、資源効率性、容量満足性 |
 | 互換性（Compatibility） | 共存性、相互運用性 |
-| インタラクション能力（Interaction capability） | 適切度認識性、習得性、運用操作性、ユーザーエラー防止性、ユーザーエンゲージメント、インクルーシビティ、ユーザーアシスタンス、自己記述性 |
+| インタラクション容易性（Interaction capability） | 適切度認識性、習得性、運用操作性、ユーザエラー防止性、ユーザエンゲージメント、インクルーシビティ、ユーザ支援性、自己記述性 |
 | 信頼性（Reliability） | 無障害性、可用性、障害許容性、回復性 |
 | セキュリティ（Security） | 機密性、インテグリティ、否認防止性、責任追跡性、真正性、耐攻撃性 |
 | 保守性（Maintainability） | モジュール性、再利用性、解析性、修正性、試験性 |
-| 柔軟性（Flexibility） | 適応性、スケーラビリティ、設置性、置換性 |
-| 安全性（Safety） | 運用制約、リスク識別、フェールセーフ、危険警告、安全な統合 |
+| 柔軟性（Flexibility） | 適応性、拡張性、設置性、置換性 |
+| 安全性（Safety） | 運用制約性、リスク識別性、フェールセーフ、危険警告性、統合時安全性 |
 
-（日本語は筆者訳）
+（日本語はJIS X 25010:2025の訳語）
 
 教科書（2024年刊）の表は2011年版にもとづく8特性で、2023年版とは次の点が異なる。
 
 - 安全性が品質特性として加わった
-- 使用性（Usability）と移植性（Portability）が、インタラクション能力と柔軟性に置き換えられた
-- 副特性では、インクルーシビティ、自己記述性、耐攻撃性、スケーラビリティが加わった。ユーザーインターフェースの美しさと成熟性は、ユーザーエンゲージメントと無障害性に置き換えられ、アクセシビリティはインクルーシビティとユーザーアシスタンスに分けられた
+- 使用性（Usability）と移植性（Portability）が、インタラクション容易性と柔軟性に置き換えられた
+- 副特性では、インクルーシビティ、自己記述性、耐攻撃性、拡張性が加わった。ユーザインタフェース快美性と成熟性は、ユーザエンゲージメントと無障害性に置き換えられ、アクセシビリティはインクルーシビティとユーザ支援性に分けられた
 
-教科書では、規格の品質特性のほかにも目的によってはステークホルダーにとって重要な品質特性がありうるとし、その例として、2023年版で柔軟性の副特性となったスケーラビリティを挙げている。そして、当たり前と思われがちでも、重要な品質特性は明示的に文書化すべきだという。
+教科書では、規格の品質特性のほかにも目的によってはステークホルダーにとって重要な品質特性がありうるとし、その例として、2023年版で柔軟性の副特性（拡張性）となったスケーラビリティを挙げている。そして、当たり前と思われがちでも、重要な品質特性は明示的に文書化すべきだという。
 
 私自身、品質特性の表は知っていますが、機能の設計で品質が議題に上がることはあまりない気がします。機能の話が中心で、品質は暗黙の前提になっているからだと思います。
 
@@ -109,8 +109,8 @@ LGの例のうち、設定可能性と信頼性、実行時の柔軟性と保守
 
 - [CPSA-F Curriculum 2027.1-RC1](https://public.isaqb.org/curriculum-foundation/release-candidate/curriculum-foundation-en.html)（2027.1-RC1-EN-20261113）, 第2章, LG 02-02, LG 02-03, LG 03-01
 - Mahbouba Gharbi, Arne Koschel, Andreas Rausch, Holger Tiemeyer, *Software Architecture Fundamentals: iSAQB-Compliant Study Guide for the Certified Professional for Software Architecture – Foundation Level Exam*, 2nd, revised and updated edition, Rheinwerk Publishing, 2024. 2.3.6（pp.31–32）, 5.2.1（pp.147–150）, 付録C 用語集（p.194）
-- [ISO/IEC 25010:2023](https://www.iso.org/standard/78176.html)（規格本文は未確認。内容は arc42・iso25000.com による）
-- arc42, "[ISO 25010](https://quality.arc42.org/standards/iso-25010)", "[Update on ISO 25010, version 2023](https://quality.arc42.org/articles/iso-25010-update-2023)", [Q42 – the arc42 quality model](https://quality.arc42.org/)
-- iso25000.com, "[ISO/IEC 25010](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010)"
+- [ISO/IEC 25010:2023](https://www.iso.org/standard/78176.html)
+- 日本産業規格 JIS X 25010:2025（ISO/IEC 25010:2023）「システム及びソフトウェア技術－システム及びソフトウェア製品の品質要求及び評価（SQuaRE）－製品品質モデル」日本規格協会, 2025
+- arc42, [Q42 – the arc42 quality model](https://quality.arc42.org/)
 - Martin Fowler, ["Is High Quality Software Worth the Cost?"](https://martinfowler.com/articles/is-quality-worth-cost.html), 2019
 - Webページはいずれも2026年12月5日閲覧
