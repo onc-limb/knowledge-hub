@@ -68,7 +68,7 @@ ISO/IEC 25010は、ソフトウェア製品を含むICT製品の品質モデル�
 
 ### 機能と品質を分ける分類
 
-LG 02-03では、分類の中には機能と品質を区別するものもあるとし、その例としてIREBを挙げている。ISO/IEC 25010では機能適合性も品質特性の1つだが、4日目に見たLG 02-02でも、製品に関わる要求を機能要求と品質要求に分けている（R1）。
+LG 02-03では、分類の中には機能と品質を区別するものもあるとし、その例として、要求工学の資格制度CPREを展開するIREB（International Requirements Engineering Board）を挙げている。ISO/IEC 25010は、機能が要求に合っている度合いを「機能適合性」として品質特性に含めているが、IREBの用語集は、システムへの要求を機能要求、品質要求、制約の3つに分けている。4日目に見たLG 02-02も、製品に関わる要求を機能要求と品質要求に分けている（R1）。
 
 ## アーキテクチャと品質
 
@@ -112,5 +112,6 @@ LGの例のうち、設定可能性と信頼性、実行時の柔軟性と保守
 - [ISO/IEC 25010:2023](https://www.iso.org/standard/78176.html)
 - 日本産業規格 JIS X 25010:2025（ISO/IEC 25010:2023）「システム及びソフトウェア技術－システム及びソフトウェア製品の品質要求及び評価（SQuaRE）－製品品質モデル」日本規格協会, 2025
 - arc42, [Q42 – the arc42 quality model](https://quality.arc42.org/)
+- IREB, [CPRE Glossary of Requirements Engineering Terminology, Version 2.2.0](https://cpre.ireb.org/en/downloads-and-resources/glossary)
 - Martin Fowler, ["Is High Quality Software Worth the Cost?"](https://martinfowler.com/articles/is-quality-worth-cost.html), 2019
 - Webページはいずれも2026年12月5日閲覧
