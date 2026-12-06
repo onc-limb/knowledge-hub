@@ -3,7 +3,7 @@ title: "ソフトウェアの品質とは何か ― ISO/IEC 25010"
 emoji: "📐"
 type: "tech"
 topics: ["architecture", "cpsa", "isaqb"]
-published: false
+published: true
 ---
 
 ## はじめに
