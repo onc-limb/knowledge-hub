@@ -3,7 +3,7 @@ title: "品質シナリオとトレードオフから考える設計"
 emoji: "📐"
 type: "tech"
 topics: ["architecture", "cpsa", "isaqb"]
-published: false
+published: true
 ---
 
 ## はじめに
